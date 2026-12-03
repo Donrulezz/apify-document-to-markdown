@@ -79,16 +79,34 @@
     },
     {
       "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "6f1c2a10-3b7e-4c2a-9d51-0a1b2c3d4e09",
+              "name": "chunks",
+              "value": "={{ $json.chunks.map(chunk => ({ ...chunk, fileName: $json.fileName, sourceUrl: $json.sourceUrl, title: $json.title })) }}",
+              "type": "array"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "6f1c2a10-3b7e-4c2a-9d51-0a1b2c3d4e10",
+      "name": "Add file name to chunks",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [880, 0]
+    },
+    {
+      "parameters": {
         "fieldToSplitOut": "chunks",
-        "include": "selectedOtherFields",
-        "fieldsToInclude": "fileName, sourceUrl, title",
         "options": {}
       },
       "id": "6f1c2a10-3b7e-4c2a-9d51-0a1b2c3d4e07",
       "name": "One item per chunk",
       "type": "n8n-nodes-base.splitOut",
       "typeVersion": 1,
-      "position": [880, 0]
+      "position": [1100, 0]
     },
     {
       "parameters": {
@@ -114,6 +132,9 @@
       "main": [[{ "node": "Only converted files", "type": "main", "index": 0 }]]
     },
     "Only converted files": {
+      "main": [[{ "node": "Add file name to chunks", "type": "main", "index": 0 }]]
+    },
+    "Add file name to chunks": {
       "main": [[{ "node": "One item per chunk", "type": "main", "index": 0 }]]
     }
   },
