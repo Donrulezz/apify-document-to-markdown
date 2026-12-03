@@ -1,0 +1,2 @@
+apify-client>=2.0
+langchain-core>=0.3

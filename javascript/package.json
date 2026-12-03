@@ -1,0 +1,13 @@
+{
+  "name": "document-to-markdown-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert PDF, DOCX, PPTX and XLSX to Markdown and RAG chunks with the Apify Actor donrulezz/document-to-markdown",
+  "scripts": {
+    "start": "node convert.mjs"
+  },
+  "dependencies": {
+    "apify-client": "^3.0.0"
+  }
+}
