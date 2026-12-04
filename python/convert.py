@@ -6,7 +6,8 @@
     python convert.py https://example.com/report.pdf https://example.com/deck.pptx
 
 Each file's Markdown is saved to ./output/<file>.md and the chunks to ./output/<file>.chunks.json.
-Failed files (scanned PDFs, private links, old .doc files) come back with an errorCode and are not charged.
+Failed files (private links, password-protected files, old .doc files) come back with an errorCode and are not charged.
+Scanned PDF pages are read with OCR (charged per OCR page; set "ocr": False to skip them).
 """
 import json
 import os

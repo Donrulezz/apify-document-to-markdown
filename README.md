@@ -7,7 +7,7 @@ Ready-to-run examples for the Apify Actor **[Document to Markdown & JSON](https:
 - **RAG chunks** (~800 tokens, configurable): each chunk carries its **page, slide or sheet** and its section path, so answers can cite sources;
 - **PowerPoint speaker notes and chart data**.
 
-You need no AI model and no API key besides your Apify token. You pay **$0.004 per converted document** (up to 50 pages), and **failed files are free**: scanned PDFs, private links and old .doc files come back with an `errorCode`.
+You need no AI model and no API key besides your Apify token. You pay **$0.004 per converted document** (up to 50 pages), plus **$0.008 per scanned PDF page** read with OCR, and **failed files are free**: private links, password-protected files and old .doc files come back with an `errorCode`.
 
 | Example | What it does |
 |---|---|
